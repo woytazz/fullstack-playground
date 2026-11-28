@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "Full-Stack Playground"
+  },
+  "common": {
+    "close": "Zamknij"
+  },
+  "errors": {
+    "unknown": "Coś poszło nie tak. Spróbuj ponownie."
+  }
+}
