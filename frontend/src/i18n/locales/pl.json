@@ -6,6 +6,7 @@
     "close": "Zamknij"
   },
   "errors": {
-    "unknown": "Coś poszło nie tak. Spróbuj ponownie."
+    "unknown": "Coś poszło nie tak. Spróbuj ponownie.",
+    "invalidResponse": "Serwer zwrócił nieoczekiwaną odpowiedź."
   }
 }

@@ -37,7 +37,7 @@ function refreshAccessToken(): Promise<string> {
 
 function toApiError(error: AxiosError): ApiError {
   const parsed = problemDetailSchema.safeParse(error.response?.data)
-  return new ApiError(error.response?.status ?? 0, parsed.success ? parsed.data : null)
+  return new ApiError(error.response?.status ?? null, parsed.success ? parsed.data : null)
 }
 
 apiClient.interceptors.request.use(async (config) => {

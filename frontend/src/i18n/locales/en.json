@@ -6,6 +6,7 @@
     "close": "Close"
   },
   "errors": {
-    "unknown": "Something went wrong. Please try again."
+    "unknown": "Something went wrong. Please try again.",
+    "invalidResponse": "The server returned an unexpected response."
   }
 }

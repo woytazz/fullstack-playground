@@ -11,11 +11,13 @@ export const problemDetailSchema = z.object({
 export type ProblemDetail = z.infer<typeof problemDetailSchema>
 
 export class ApiError extends Error {
-  status: number
+  status: number | null
   problem: ProblemDetail | null
 
-  constructor(status: number, problem: ProblemDetail | null = null) {
-    super(problem?.detail ?? problem?.title ?? `HTTP ${status}`)
+  constructor(status: number | null, problem: ProblemDetail | null = null) {
+    super(
+      problem?.detail ?? problem?.title ?? (status === null ? 'Network error' : `HTTP ${status}`),
+    )
     this.name = 'ApiError'
     this.status = status
     this.problem = problem
