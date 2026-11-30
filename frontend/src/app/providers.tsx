@@ -3,7 +3,7 @@ import { MutationCache, QueryCache, QueryClient, QueryClientProvider } from '@ta
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools'
 import { ZodError } from 'zod'
 import { ApiError } from '@/api/errors'
-import { Snackbar } from '@/components/common/Snackbar'
+import { Snackbar } from '@/components/common/snackbar'
 import i18n from '@/i18n'
 import { useSnackbarStore } from '@/stores/snackbar'
 
